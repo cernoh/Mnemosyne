@@ -1,0 +1,14 @@
+{
+  "name": "graph-memory",
+  "version": "1.0.0",
+  "description": "Graph memory structure over kratos-memory storage, exposed as MCP tools for knowledge graph operations",
+  "author": "OpenCode",
+  "main": "../dist/index.js",
+  "permissions": {
+    "fs": true,
+    "exec": true
+  },
+  "config": {
+    "serverPath": "../dist/mcp/server.js"
+  }
+}
